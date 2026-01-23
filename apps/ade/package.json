@@ -70,7 +70,7 @@
     "encoding": "^0.1.13",
     "geist": "^1.2.1",
     "hjson": "^3.2.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lucide-react": "^0.316.0",
     "mailparser": "^3.6.7",
     "next": "^14.0.4",
